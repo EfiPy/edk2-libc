@@ -418,7 +418,7 @@ static PyStructSequence_Field stat_result_fields[] = {
 #ifdef HAVE_STRUCT_STAT_ST_BLKSIZE
 #define ST_BLKSIZE_IDX 8
 #else
-#define ST_BLKSIZE_IDX 12
+#define ST_BLKSIZE_IDX 7
 #endif
 
 #ifdef HAVE_STRUCT_STAT_ST_BLOCKS
@@ -455,7 +455,7 @@ static PyStructSequence_Desc stat_result_desc = {
     "stat_result", /* name */
     stat_result__doc__, /* doc */
     stat_result_fields,
-    10
+    5
 };
 
 #ifndef UEFI_C_SOURCE   /* Not in UEFI */
@@ -507,7 +507,7 @@ statresult_new(PyTypeObject *type, PyObject *args, PyObject *kwds)
     /* If we have been initialized from a tuple,
        st_?time might be set to None. Initialize it
        from the int slots.  */
-    for (i = 7; i <= 9; i++) {
+    for (i = 2; i <= 4; i++) {
         if (result->ob_item[i+3] == Py_None) {
             Py_DECREF(Py_None);
             Py_INCREF(result->ob_item[i]);

@@ -166,6 +166,7 @@ struct _inittab _PyImport_Inittab[] = {
     { "_ctypes", PyInit__ctypes },
 #endif
     {"_EfiPy2", PyInit__EfiPy2},
+    {"_pickle", PyInit__pickle},
 
     /* Sentinel */
     {0, 0}

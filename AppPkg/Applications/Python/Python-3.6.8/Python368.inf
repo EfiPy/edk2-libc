@@ -258,6 +258,7 @@ Modules/zlib
   Modules/zlib/trees.c                 #
   Modules/zlib/uncompr.c               #
   Modules/zlib/zutil.c                 #
+  PyMod-$(PYTHON_VERSION)/Modules/_pickle.c
 
 #Modules/ctypes
   # PyMod-$(PYTHON_VERSION)/Modules/_ctypes/_ctypes.c    | MSFT          #
